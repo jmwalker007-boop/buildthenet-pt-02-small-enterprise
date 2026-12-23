@@ -1,2 +1,40 @@
-# buildthenet-pt-02-small-enterprise
-Small Enterprise Office: a network project built on BuildTheNet
+# Small Enterprise Office
+
+_Level: foundation — Enterprise Campus & LAN — Switching · SVIs · DHCP · Static Routing_
+
+**Status: In progress.** A work-in-progress snapshot; the project is not complete.
+
+Snapshot taken 2026-12-23. Built in a simulation — no physical or production equipment was involved.
+
+## Scenario
+
+Corran Surveyors has outgrown its single 24-port switch: twelve staff, a plotter and a file server on one floor. Add a second switch, join the two without creating a loop, and keep everyone, including the file server, on one addressed subnet behind the router.
+
+### Why it matters
+
+The first design decision an engineer makes is where the second switch goes and how the two are joined. Doing it for a small office, where a loop takes the whole firm offline, is that decision at its smallest scale.
+
+## Requirements
+
+| # | Requirement | Status | Checked by |
+|---|---|---|---|
+| 1 | Place a router, two switches and at least four hosts. | Passed | Sandbox check |
+| 2 | Join the two switches with a single uplink and keep the topology loop-free. | Passed | Sandbox check |
+| 3 | Address the office from one subnet, with the router as the gateway. | Not yet passing | Sandbox check |
+| 4 | Add a server and confirm every host can reach it. | Not yet passing | Sandbox check |
+
+## Topology
+
+![Topology diagram](topology.svg)
+
+## Device configurations
+
+Running-configs as `show running-config` prints them in the BuildTheNet sandbox. Passwords, secrets, keys and SNMP communities are replaced with `<removed>`.
+
+- [Router-1](configs/Router-1.txt)
+- [Switch-1](configs/Switch-1.txt)
+- [Switch-2](configs/Switch-2.txt)
+
+---
+
+Built on [BuildTheNet](https://www.buildthenet.io/projects/proj-pt-02-small-enterprise)
