@@ -1,8 +1,10 @@
+[Completion summary and commands](COMPLETION.md)
+
 # Small Enterprise Office
 
 _Level: foundation — Enterprise Campus & LAN — Switching · SVIs · DHCP · Static Routing_
 
-**Status: In progress.** A work-in-progress snapshot; the project is not complete.
+**Status: Verified.** Completed on 2026-12-23; every requirement was machine-checked against the network built in BuildTheNet and passed.
 
 Snapshot taken 2026-12-23. Built in a simulation — no physical or production equipment was involved.
 
@@ -40,7 +42,7 @@ The first design decision an engineer makes is where the second switch goes and 
 
 ## Device configurations
 
-Running-configs as `show running-config` prints them in the BuildTheNet sandbox. Passwords, secrets, keys and SNMP communities are replaced with `<removed>`.
+Running-configs as `show running-config` prints them in the BuildTheNet sandbox. <removed>
 
 - [Router-1](configs/Router-1.txt)
 - [Switch-1](configs/Switch-1.txt)
