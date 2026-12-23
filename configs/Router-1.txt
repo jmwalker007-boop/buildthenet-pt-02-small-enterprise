@@ -6,6 +6,7 @@ hostname Router-1
 !
 interface Gi0/0
  no shutdown
+ ip address 192.168.1.1 255.255.255.0
 !
 interface Gi0/1
  no shutdown
@@ -22,4 +23,10 @@ interface Se0/0/1
 interface Console
  no shutdown
  switchport mode access
+!
+ip dhcp pool OFFICE
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.1
+ dns-server 8.8.8.8
+ lease 1
 end
