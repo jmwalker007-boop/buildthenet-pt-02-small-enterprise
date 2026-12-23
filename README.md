@@ -21,7 +21,7 @@ The first design decision an engineer makes is where the second switch goes and 
 | 1 | Place a router, two switches and at least four hosts. | Passed | Sandbox check |
 | 2 | Join the two switches with a single uplink and keep the topology loop-free. | Passed | Sandbox check |
 | 3 | Address the office from one subnet, with the router as the gateway. | Passed | Sandbox check |
-| 4 | Add a server and confirm every host can reach it. | Not yet passing | Sandbox check |
+| 4 | Add a server and confirm every host can reach it. | Passed | Sandbox check |
 
 ## Topology
 
@@ -36,6 +36,7 @@ The first design decision an engineer makes is where the second switch goes and 
 | PC-2 | Eth0 | 192.168.1.13/24 | 255.255.255.0 | VLAN 1 | 192.168.1.1 |
 | PC-3 | Eth0 | 192.168.1.14/24 | 255.255.255.0 | VLAN 1 | 192.168.1.1 |
 | PC-4 | Eth0 | 192.168.1.12/24 | 255.255.255.0 | VLAN 1 | 192.168.1.1 |
+| Web-1 | Eth0 | 192.168.1.10/24 | 255.255.255.0 | VLAN 1 | 192.168.1.1 |
 
 ## Device configurations
 
